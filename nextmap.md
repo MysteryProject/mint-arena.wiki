@@ -1,7 +1,7 @@
 # nextmap modes
 
 * "random" - Randomly selects a map from loaded arena info
-* "file" - Randomly selects a map from "#mapcycle.txt"
+* "file" - Randomly selects a map from "mapcycle.txt"
 * any other value - use nextmap command normally
 
 # mapcycle.txt
