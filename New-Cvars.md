@@ -2,6 +2,8 @@
 
 ### Misc
 * **_g_nextmapmode_** - sets the [nextmap](nextmap) selection mode (default: "")
+* **_g_gunGameWeapons_** - gun game progression type, see [GunGame](Gun Game) (default: "classic")
+* **_g_instagibWeapon_** - weapon to use for instagib mode (default: "weapon_railgun")
 
 # Client (CGAME)
 
@@ -15,4 +17,5 @@
 
 ### Other
 
+* **_cg_oldAwards_** - use old quake 3 kill awards and disable unreal tournament style ones (default: 0)
 * **_cg_showLowAmmoPerWeapon_** - makes low/out-of ammo warnings show per weapon (default: 1)
