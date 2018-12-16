@@ -2,7 +2,7 @@
 
 ### Misc
 * **_g_nextmapmode_** - sets the [nextmap](nextmap) selection mode (default: "")
-* **_g_gunGameWeapons_** - gun game progression type, see [GunGame](Gun Game) (default: "classic")
+* **_g_gunGameWeapons_** - gun game progression type, see [Gun Game](Game-Modes#gun-game) (default: "classic")
 * **_g_instagibWeapon_** - weapon to use for instagib mode (default: "weapon_railgun")
 
 # Client (CGAME)
