@@ -1,3 +1,12 @@
+# Client (CGAME)
+
+### GUI
+* **_cg_drawWeaponSelect_** - change style and position of weapon select [-4, 4] (default: 1)
+
+
+***
+
+#### old
 # Server (GAME)
 
 ### Misc
