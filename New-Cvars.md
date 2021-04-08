@@ -4,6 +4,10 @@
 * **_cg_drawWeaponSelect_** - change style and position of weapon select [-4, 4] (default: 1)
 
 
+# Server (GAME)
+
+### Misc
+* **_g_gunGameWeapons_** - GunGame weapon order see [Gun Game](Game-Modes#gun-game) (default : "classic")
 ***
 
 #### old
