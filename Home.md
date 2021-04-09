@@ -9,4 +9,4 @@
 * **_cg_drawSpeed_** - draw speed, 0 off, 1 topright, 2 center, 3 center small [0, 3] (default: 0)
 
 ### Misc
-* **_g_gunGameWeapons_** - GunGame weapon order see [Gun Game](Game-Modes#gun-game) (default : "classic")
+* **_g_gunGameWeapons_** - GunGame weapon order (default : "classic")
