@@ -2,6 +2,7 @@
 
 ### GUI
 * **_cg_drawWeaponSelect_** - change style and position of weapon select [-4, 4] (default: 1)
+* **_cg_drawSpeed_** - draw speed, 0 off, 1 topright, 2 center, 3 center small [0, 3] (default: 0)
 
 
 # Server (GAME)
